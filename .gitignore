@@ -1,0 +1,21 @@
+# 图片与音频体积大，按约定不上传
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.ico
+*.psd
+*.ogg
+*.wav
+*.mp3
+*.mid
+*.m4a
+*.exe
+*.rgss3a
+Graphics/**/*.zip
+# 工具缓存与存档
+.rpgvxace-mcp/
+Save*.rvdata2
+Thumbs.db
+desktop.ini
