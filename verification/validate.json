@@ -1,0 +1,29 @@
+{
+  "checks_run": [
+    "map tree, map properties and encounters",
+    "event command structure and references (plus every common event and troop page, which belong to the project rather than to a map)"
+  ],
+  "maps_examined": 429,
+  "counts": {
+    "error": 0,
+    "warning": 1,
+    "info": 0
+  },
+  "findings": [
+    {
+      "severity": "warning",
+      "rule": "missing_graphic",
+      "message": "tileset 7 (和風フィールド) sheet A2 names \"和TileA2外\", which is not in Graphics/Tilesets. Add the file, or point the reference at one that is there.",
+      "where": "tilesets 7 field tileset_names",
+      "location": {
+        "kind": "database",
+        "entry_id": 7,
+        "table": "tilesets",
+        "field": "tileset_names"
+      },
+      "checked": "108 files in Graphics/Tilesets and any located RTP"
+    }
+  ],
+  "findings_truncated": false,
+  "rules_note": "Rules only cover event command parameters whose layout is confirmed for both VX Ace and VX; commands outside that set are not checked."
+}

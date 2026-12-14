@@ -2,7 +2,7 @@ map:1/event:1/page:0/cmd:16	这里是哪……？
 map:2/display_name	废弃设施
 map:2/event:2/page:0/cmd:2	打不开门。\n似乎被什么机关锁住了。
 map:2/event:2/page:0/cmd:7	对面有谁在尝试开门！
-map:2/event:2/page:0/cmd:42	\\NAME[？？？？]戴亚！\n侵入成功哟！
+map:2/event:2/page:0/cmd:42	\\NAME[？？？？]戴亚！\n侵入成功哟！♥
 map:2/event:2/page:0/cmd:48	居然用蛮力打开……\n要是触发了什么陷阱可怎么办啊。
 map:2/event:2/page:0/cmd:53	\\NAME[？？？？]这不是没触发吗？
 map:2/event:2/page:0/cmd:55	是没有啦。\n但拉比你还是有点太轻率……
