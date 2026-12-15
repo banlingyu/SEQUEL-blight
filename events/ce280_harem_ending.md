@@ -1,7 +1,7 @@
-# Common Event 280 - harem ending (runtime fixed)
+# Common Event 280 - harem ending (face fixed)
 
 ```
-=== CE280 commands (indent fixed) ===
+=== CE280 (face 偽ラビィ 修正) ===
   0| Fadeout Screen
   1| Change Transparency (0)
   2| Change Map Name Display (1)
@@ -32,7 +32,7 @@
  27|   Show Text (face ダイア[0])
  28|   "大家都平安，那就够了。……包括我在内。"
  29|   "那家伙也终于能好好活下去了。"
- 30|   Show Text (face 伪ラビィ[0])
+ 30|   Show Text (face 偽ラビィ[0])
  31|   "……身体也好，性别也好，都怎样都好了啦。"
  32|   "最喜欢你了。这次，不再只是戴亚的能量来源。"
  33| End Branch
