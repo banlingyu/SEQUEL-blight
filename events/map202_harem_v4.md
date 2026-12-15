@@ -1,4 +1,4 @@
-# Map202 / EV002 page7 - 后宫地牢页 v4 (四人线救戴亚 / 五人线开门读卡 + 4 颗幸福之石)
+# Map202 / EV002 page7 - 后宫地牢页 v5 (开门流程 + 幸福之石按角色位置：5人4颗/4人3颗 + 闪光动画)
 
 ```
 === EV002 page 7 (trigger player touch, priority 0) ===
@@ -113,33 +113,33 @@
 === EV002 page 8 (trigger action button, priority 0) ===
   0| Wait: 1 frames
   1| 
-=== EV003 EV003 @(15,19) page0 trig=action button prio=1 gfx=!Other3 idx6 cond sw1=- sw2=- var=->=- self=- ===
-=== EV003 EV003 @(15,19) page1 trig=action button prio=0 gfx= idx0 cond sw1=- sw2=- var=213>=2 self=- ===
-=== EV004 EV004 @(15,23) page0 trig=action button prio=1 gfx=!Other3 idx6 cond sw1=- sw2=- var=->=- self=- ===
-=== EV004 EV004 @(15,23) page1 trig=action button prio=0 gfx= idx0 cond sw1=- sw2=- var=213>=1 self=- ===
-=== EV005 ラビィ @(14,15) page0 trig=action button prio=1 gfx=Actordot1 idx0 cond sw1=- sw2=- var=->=- self=- ===
-=== EV005 ラビィ @(14,15) page1 trig=action button prio=0 gfx= idx0 cond sw1=109 sw2=- var=->=- self=- ===
-=== EV005 ラビィ @(14,15) page2 trig=action button prio=0 gfx= idx0 cond sw1=- sw2=- var=213>=3 self=- ===
-=== EV006 ダイア @(16,15) page0 trig=action button prio=1 gfx=Actordot1 idx4 cond sw1=- sw2=- var=->=- self=- ===
-=== EV006 ダイア @(16,15) page1 trig=action button prio=0 gfx= idx0 cond sw1=113 sw2=- var=->=- self=- ===
-=== EV006 ダイア @(16,15) page2 trig=action button prio=0 gfx= idx0 cond sw1=- sw2=- var=213>=3 self=- ===
-=== EV007 ニクス @(11,24) page0 trig=action button prio=1 gfx=Actordot1 idx2 cond sw1=- sw2=- var=->=- self=- ===
-=== EV007 ニクス @(11,24) page1 trig=action button prio=0 gfx= idx0 cond sw1=111 sw2=- var=->=- self=- ===
-=== EV007 ニクス @(11,24) page2 trig=action button prio=0 gfx= idx0 cond sw1=- sw2=- var=213>=3 self=- ===
-=== EV008 ティレマ @(14,26) page0 trig=action button prio=1 gfx=Actordot1 idx3 cond sw1=- sw2=- var=->=- self=- ===
-=== EV008 ティレマ @(14,26) page1 trig=action button prio=0 gfx= idx0 cond sw1=112 sw2=- var=->=- self=- ===
-=== EV008 ティレマ @(14,26) page2 trig=action button prio=0 gfx= idx0 cond sw1=- sw2=- var=213>=3 self=- ===
-=== EV009 ウーラ @(10,25) page0 trig=action button prio=1 gfx=Actordot1 idx1 cond sw1=- sw2=- var=->=- self=- ===
-=== EV009 ウーラ @(10,25) page1 trig=action button prio=0 gfx= idx0 cond sw1=110 sw2=- var=->=- self=- ===
-=== EV009 ウーラ @(10,25) page2 trig=action button prio=0 gfx= idx0 cond sw1=- sw2=- var=213>=3 self=- ===
-=== EV010 EV010 @(14,1) page0 trig=player touch prio=0 gfx= idx0 cond sw1=- sw2=- var=->=- self=- ===
-=== EV012 后宫石-拉比位 @(14,15) page0 trig=player touch prio=0 gfx=!$_sparkle idx0 cond sw1=109 sw2=110 var=->=- self=- ===
-=== EV012 后宫石-拉比位 @(14,15) page1 trig=player touch prio=0 gfx= idx0 cond sw1=- sw2=- var=->=- self=A ===
-=== EV013 后宫石-尼克丝位 @(11,24) page0 trig=player touch prio=0 gfx=!$_sparkle idx0 cond sw1=109 sw2=110 var=->=- self=- ===
-=== EV013 后宫石-尼克丝位 @(11,24) page1 trig=player touch prio=0 gfx= idx0 cond sw1=- sw2=- var=->=- self=A ===
-=== EV014 后宫石-缇蕾玛位 @(14,26) page0 trig=player touch prio=0 gfx=!$_sparkle idx0 cond sw1=109 sw2=110 var=->=- self=- ===
-=== EV014 后宫石-缇蕾玛位 @(14,26) page1 trig=player touch prio=0 gfx= idx0 cond sw1=- sw2=- var=->=- self=A ===
-=== EV014 后宫石-缇蕾玛位 @(14,26) page2 trig=player touch prio=0 gfx= idx0 cond sw1=258 sw2=- var=->=- self=- ===
-=== EV015 后宫石-乌菈位 @(10,25) page0 trig=player touch prio=0 gfx=!$_sparkle idx0 cond sw1=109 sw2=110 var=->=- self=- ===
-=== EV015 后宫石-乌菈位 @(10,25) page1 trig=player touch prio=0 gfx= idx0 cond sw1=- sw2=- var=->=- self=A ===
+=== EV003 EV003 @(15,19) page0 trig=action button prio=1 gfx=!Other3 idx6 dir2 pattern0 step_anime=False dir_fix=True cond sw1=- sw2=- var=->=- self=- ===
+=== EV003 EV003 @(15,19) page1 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=213>=2 self=- ===
+=== EV004 EV004 @(15,23) page0 trig=action button prio=1 gfx=!Other3 idx6 dir2 pattern0 step_anime=False dir_fix=True cond sw1=- sw2=- var=->=- self=- ===
+=== EV004 EV004 @(15,23) page1 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=213>=1 self=- ===
+=== EV005 ラビィ @(14,15) page0 trig=action button prio=1 gfx=Actordot1 idx0 dir6 pattern1 step_anime=False dir_fix=False cond sw1=- sw2=- var=->=- self=- ===
+=== EV005 ラビィ @(14,15) page1 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=109 sw2=- var=->=- self=- ===
+=== EV005 ラビィ @(14,15) page2 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=213>=3 self=- ===
+=== EV006 ダイア @(16,15) page0 trig=action button prio=1 gfx=Actordot1 idx4 dir4 pattern1 step_anime=True dir_fix=False cond sw1=- sw2=- var=->=- self=- ===
+=== EV006 ダイア @(16,15) page1 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=113 sw2=- var=->=- self=- ===
+=== EV006 ダイア @(16,15) page2 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=213>=3 self=- ===
+=== EV007 ニクス @(11,24) page0 trig=action button prio=1 gfx=Actordot1 idx2 dir2 pattern1 step_anime=False dir_fix=False cond sw1=- sw2=- var=->=- self=- ===
+=== EV007 ニクス @(11,24) page1 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=111 sw2=- var=->=- self=- ===
+=== EV007 ニクス @(11,24) page2 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=213>=3 self=- ===
+=== EV008 ティレマ @(14,26) page0 trig=action button prio=1 gfx=Actordot1 idx3 dir4 pattern1 step_anime=False dir_fix=False cond sw1=- sw2=- var=->=- self=- ===
+=== EV008 ティレマ @(14,26) page1 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=112 sw2=- var=->=- self=- ===
+=== EV008 ティレマ @(14,26) page2 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=213>=3 self=- ===
+=== EV009 ウーラ @(10,25) page0 trig=action button prio=1 gfx=Actordot1 idx1 dir6 pattern1 step_anime=False dir_fix=False cond sw1=- sw2=- var=->=- self=- ===
+=== EV009 ウーラ @(10,25) page1 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=110 sw2=- var=->=- self=- ===
+=== EV009 ウーラ @(10,25) page2 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=213>=3 self=- ===
+=== EV010 EV010 @(14,1) page0 trig=player touch prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=->=- self=- ===
+=== EV012 后宫石-戴亚位 @(16,15) page0 trig=player touch prio=0 gfx=!$_sparkle idx0 dir2 pattern1 step_anime=True dir_fix=True cond sw1=109 sw2=110 var=->=- self=- ===
+=== EV012 后宫石-戴亚位 @(16,15) page1 trig=player touch prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=->=- self=A ===
+=== EV012 后宫石-戴亚位 @(16,15) page2 trig=action button prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=258 sw2=- var=->=- self=- ===
+=== EV013 后宫石-尼克丝位 @(11,24) page0 trig=player touch prio=0 gfx=!$_sparkle idx0 dir2 pattern1 step_anime=True dir_fix=True cond sw1=109 sw2=110 var=->=- self=- ===
+=== EV013 后宫石-尼克丝位 @(11,24) page1 trig=player touch prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=->=- self=A ===
+=== EV014 后宫石-缇蕾玛位 @(14,26) page0 trig=player touch prio=0 gfx=!$_sparkle idx0 dir2 pattern1 step_anime=True dir_fix=True cond sw1=109 sw2=110 var=->=- self=- ===
+=== EV014 后宫石-缇蕾玛位 @(14,26) page1 trig=player touch prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=->=- self=A ===
+=== EV015 后宫石-乌菈位 @(10,25) page0 trig=player touch prio=0 gfx=!$_sparkle idx0 dir2 pattern1 step_anime=True dir_fix=True cond sw1=109 sw2=110 var=->=- self=- ===
+=== EV015 后宫石-乌菈位 @(10,25) page1 trig=player touch prio=0 gfx= idx0 dir2 pattern0 step_anime=False dir_fix=False cond sw1=- sw2=- var=->=- self=A ===
 ```

@@ -1,18 +1,18 @@
-# Map201 / EV002 - 后宫会合页 v4 (原版节奏分段 + 伪拉比前置 + 归队隐藏 s260)
+# Map201 / EV002 - 后宫会合页 v5 (倒过来的凹站位 + 先叫到一旁 + 戴亚先说 + 归队隐藏 s260)
 
 ```
 === EV002 page 7 (trigger autorun, priority 1, through False) ===
   0| Control Switches: switch 260 = OFF
   1| Wait: 20 frames
-  2| Set Move Route: player
-  3| > Move Up
-  4| > Move Up
-  5| > Move Up
-  6| > Move Up
-  7| > Move Up
-  8| > Move Up
-  9| > Move Up
- 10| Conditional Branch: switch 113 is ON
+  2| Conditional Branch: switch 113 is ON
+  3|   Control Switches: switch 258 = OFF
+  4|   Set Move Route: player
+  5|   > Move Up
+  6|   > Move Up
+  7|   > Move Up
+  8|   > Move Left
+  9|   > Move Left
+ 10|   > Move Left
  11|   Show Text (no face)
  12|   "（偽ラビィ把\N[21]叫到了一旁。）"
  13|   Fadeout Screen
@@ -140,135 +140,150 @@
 135|   Tint Screen: tone (0, 0, 0, 0), 1 frames, wait
 136|   Wait: 60 frames
 137|   Fadein Screen
-138| End Branch
-139| Show Picture 1: Talkactor01-5 at (160, 0)
-140| Tint Screen: tone (-68, -68, -68, 0), 10 frames, wait
-141| Move Picture 1: to (160, 0) over 10 frames
-142| Play BGM: Theme1
-143| Show Text (face ラビィ[0])
-144| "啊，\N[21]！"
-145| "太好了，你没事啊……！"
-146| Show Picture 1: Talkactor01-6 at (160, 0)
-147| Show Text (face ラビィ[0])
-148| "这前面的门踢都踢不开，"
-149| "\N[21]来的那扇门也打不开……"
-150| "完全是被封死在这里面来着呢。"
-151| Show Picture 1: Talkactor01-2 at (160, 0)
-152| Show Text (face ラビィ[0])
-153| "……\N[21]，我啊。"
-154| "我从最初遇到你以来，就一直……"
-155| "……就一直很在意你呢。"
-156| Show Text (face ラビィ[0])
-157| "……诶嘿嘿。"
-158| "真正的原因，等我们出去再告诉你！"
-159| Show Picture 1: Talkactor02-5 at (160, 0)
-160| Show Text (face ウーラ[0])
-161| "啊，\N[21]！你没事啊！"
-162| Show Picture 1: Talkactor02-1 at (160, 0)
-163| Show Text (face ウーラ[0])
-164| "这前面的门也不知是锁住了还是坏掉了，"
-165| "怎么样都打不开。"
-166| "……\N[21]来的门也打不开哟。"
-167| Show Picture 1: Talkactor02-2 at (160, 0)
-168| Show Text (face ウーラ[0])
-169| "实际上有来所以帮大忙了呢。\!"
-170| "……我遇到麻烦的时候，"
-171| "\N[21]总是会来帮助我呢。"
-172| Show Picture 1: Talkactor02-3 at (160, 0)
-173| Show Text (face ウーラ[0])
-174| "……那个！"
-175| "平安出去之后，能两个人稍微聊一聊吗。"
-176| "有些……想告诉你的事情。"
-177| Show Text (face ウーラ[0])
-178| "现、现在说不出口的啦。"
-179| "现在就专心想办法逃出这里吧！"
-180| Show Picture 1: Talkactor03-5 at (160, 0)
-181| Show Text (face ニクス[0])
-182| "\N[21]……！你没事……太好了。"
-183| Show Picture 1: Talkactor03-7 at (160, 0)
-184| Show Text (face ニクス[0])
-185| "这个门打不开……"
-186| "\N[21]来的门也打不开。"
-187| "我还以为……要被一直关在这里了呢。"
-188| Show Picture 1: Talkactor03-2 at (160, 0)
-189| Show Text (face ニクス[0])
-190| "但是，\N[21]来了。"
-191| "来找到我了……"
-192| Show Text (face ニクス[0])
-193| "……一直都是这样。"
-194| "\N[21]愿意和我在一起。"
-195| "有需要我……"
-196| Show Picture 1: Talkactor03-3 at (160, 0)
-197| Show Text (face ニクス[0])
-198| "……我也需要\N[21]。"
-199| "一直一直都需要。"
-200| "所以，那个……"
-201| Show Picture 1: Talkactor03-6 at (160, 0)
-202| Show Text (face ニクス[0])
-203| "……嗯嗯。"
-204| "后续等下次再说……"
-205| "现在就早点出去吧。"
-206| Show Picture 1: Talkactor04-5 at (160, 0)
-207| Show Text (face ティレマ[0])
-208| "\N[21]先生！你没事啊，真是太好了……！"
-209| Show Picture 1: Talkactor04-1 at (160, 0)
-210| Show Text (face ティレマ[0])
-211| "就我个人来说情况倒确实是变好了就是了呢。"
-212| "刚才那种被关在这里的处境……"
-213| "很让人……不安呢。"
-214| Show Picture 1: Talkactor04-4 at (160, 0)
-215| Show Text (face ティレマ[0])
-216| "……是啊，很不安啊。"
-217| "\N[21]先生，我是……我是、很懦弱的人类来的。"
-218| "是军中不该有的胆小鬼来的。"
-219| Show Text (face ティレマ[0])
-220| "所以才会，为了能变成大家能够依赖的人……"
-221| "一直欺骗着自己活了过来。"
-222| "还自以为已经变强了。"
-223| Show Picture 1: Talkactor04-2 at (160, 0)
-224| Show Text (face ティレマ[0])
-225| "……但是。"
-226| "最近，似乎我也终于找到属于自己的内心支柱了。"
-227| "现在看到你的脸，听到你的声音，才终于发现了。"
-228| Show Text (face ティレマ[0])
-229| "好了，\N[21]先生。"
-230| "我们出去这里吧。"
-231| Conditional Branch: switch 113 is ON
-232|   Erase Picture 1
-233|   Show Text (face ダイア[0])
-234|   "……结束了吗。"
-235|   "那家伙是个奇怪的家伙，取向也是。"
-236|   "不过，是个好家伙啊……是应该获得幸福的存在。"
-237|   Show Text (face ダイア[0])
-238|   "……就拜托你了。"
-239| End Branch
-240| Fadeout BGM (1)
-241| Fadeout Screen
-242| Erase Picture 1
-243| Tint Screen: tone (0, 0, 0, 0), 1 frames, wait
-244| Wait: 60 frames
-245| Control Self Switch: A = ON
-246| Control Switches: switch 260 = ON
-247| Fadein Screen
-248| Play SE: Key
-249| Wait: 30 frames
-250| Show Balloon Icon: player, balloon 2, wait
-251| Show Text (face ラビィ[0])
-252| "唔？"
-253| "刚才是不是有开锁一样的声音？"
-254| "是不是可以继续前进了呢？"
-255| 
+138|   Set Move Route: player
+139|   > Move Right
+140|   > Move Right
+141|   > Move Right
+142|   > Move Up
+143|   > Move Up
+144|   > Move Up
+145|   > Move Up
+146|   Show Text (face ダイア[0])
+147|   "……结束了吗。"
+148|   "那家伙是个奇怪的家伙，取向也是。"
+149|   "不过，是个好家伙啊……是应该获得幸福的存在。"
+150|   Show Text (face ダイア[0])
+151|   "……就拜托你了。"
+152| Else
+153|   Control Switches: switch 258 = ON
+154|   Set Move Route: player
+155|   > Move Up
+156|   > Move Up
+157|   > Move Up
+158|   > Move Up
+159|   > Move Up
+160|   > Move Up
+161|   > Move Up
+162| End Branch
+163| Show Picture 1: Talkactor01-5 at (160, 0)
+164| Tint Screen: tone (-68, -68, -68, 0), 10 frames, wait
+165| Move Picture 1: to (160, 0) over 10 frames
+166| Play BGM: Theme1
+167| Show Text (face ラビィ[0])
+168| "啊，\N[21]！"
+169| "太好了，你没事啊……！"
+170| Show Picture 1: Talkactor01-6 at (160, 0)
+171| Show Text (face ラビィ[0])
+172| "这前面的门踢都踢不开，"
+173| "\N[21]来的那扇门也打不开……"
+174| "完全是被封死在这里面来着呢。"
+175| Show Picture 1: Talkactor01-2 at (160, 0)
+176| Show Text (face ラビィ[0])
+177| "……\N[21]，我啊。"
+178| "我从最初遇到你以来，就一直……"
+179| "……就一直很在意你呢。"
+180| Show Text (face ラビィ[0])
+181| "……诶嘿嘿。"
+182| "真正的原因，等我们出去再告诉你！"
+183| Show Picture 1: Talkactor02-5 at (160, 0)
+184| Show Text (face ウーラ[0])
+185| "啊，\N[21]！你没事啊！"
+186| Show Picture 1: Talkactor02-1 at (160, 0)
+187| Show Text (face ウーラ[0])
+188| "这前面的门也不知是锁住了还是坏掉了，"
+189| "怎么样都打不开。"
+190| "……\N[21]来的门也打不开哟。"
+191| Show Picture 1: Talkactor02-2 at (160, 0)
+192| Show Text (face ウーラ[0])
+193| "实际上有来所以帮大忙了呢。\!"
+194| "……我遇到麻烦的时候，"
+195| "\N[21]总是会来帮助我呢。"
+196| Show Picture 1: Talkactor02-3 at (160, 0)
+197| Show Text (face ウーラ[0])
+198| "……那个！"
+199| "平安出去之后，能两个人稍微聊一聊吗。"
+200| "有些……想告诉你的事情。"
+201| Show Text (face ウーラ[0])
+202| "现、现在说不出口的啦。"
+203| "现在就专心想办法逃出这里吧！"
+204| Show Picture 1: Talkactor03-5 at (160, 0)
+205| Show Text (face ニクス[0])
+206| "\N[21]……！你没事……太好了。"
+207| Show Picture 1: Talkactor03-7 at (160, 0)
+208| Show Text (face ニクス[0])
+209| "这个门打不开……"
+210| "\N[21]来的门也打不开。"
+211| "我还以为……要被一直关在这里了呢。"
+212| Show Picture 1: Talkactor03-2 at (160, 0)
+213| Show Text (face ニクス[0])
+214| "但是，\N[21]来了。"
+215| "来找到我了……"
+216| Show Text (face ニクス[0])
+217| "……一直都是这样。"
+218| "\N[21]愿意和我在一起。"
+219| "有需要我……"
+220| Show Picture 1: Talkactor03-3 at (160, 0)
+221| Show Text (face ニクス[0])
+222| "……我也需要\N[21]。"
+223| "一直一直都需要。"
+224| "所以，那个……"
+225| Show Picture 1: Talkactor03-6 at (160, 0)
+226| Show Text (face ニクス[0])
+227| "……嗯嗯。"
+228| "后续等下次再说……"
+229| "现在就早点出去吧。"
+230| Show Picture 1: Talkactor04-5 at (160, 0)
+231| Show Text (face ティレマ[0])
+232| "\N[21]先生！你没事啊，真是太好了……！"
+233| Show Picture 1: Talkactor04-1 at (160, 0)
+234| Show Text (face ティレマ[0])
+235| "就我个人来说情况倒确实是变好了就是了呢。"
+236| "刚才那种被关在这里的处境……"
+237| "很让人……不安呢。"
+238| Show Picture 1: Talkactor04-4 at (160, 0)
+239| Show Text (face ティレマ[0])
+240| "……是啊，很不安啊。"
+241| "\N[21]先生，我是……我是、很懦弱的人类来的。"
+242| "是军中不该有的胆小鬼来的。"
+243| Show Text (face ティレマ[0])
+244| "所以才会，为了能变成大家能够依赖的人……"
+245| "一直欺骗着自己活了过来。"
+246| "还自以为已经变强了。"
+247| Show Picture 1: Talkactor04-2 at (160, 0)
+248| Show Text (face ティレマ[0])
+249| "……但是。"
+250| "最近，似乎我也终于找到属于自己的内心支柱了。"
+251| "现在看到你的脸，听到你的声音，才终于发现了。"
+252| Show Text (face ティレマ[0])
+253| "好了，\N[21]先生。"
+254| "我们出去这里吧。"
+255| Fadeout BGM (1)
+256| Fadeout Screen
+257| Erase Picture 1
+258| Tint Screen: tone (0, 0, 0, 0), 1 frames, wait
+259| Wait: 60 frames
+260| Control Self Switch: A = ON
+261| Control Switches: switch 260 = ON
+262| Fadein Screen
+263| Play SE: Key
+264| Wait: 30 frames
+265| Show Balloon Icon: player, balloon 2, wait
+266| Show Text (face ラビィ[0])
+267| "唔？"
+268| "刚才是不是有开锁一样的声音？"
+269| "是不是可以继续前进了呢？"
+270| 
 === EV002 page 8 (trigger action button, priority 0, through False) ===
   0| Wait: 1 frames
   1| 
-=== EV004 后宫站位-拉比 @(14,6) page0 trig=action button prio=1 through=True gfx=Actordot1 idx0 cond sw1=109 sw2=110 cmds=2 ===
-=== EV004 后宫站位-拉比 @(14,6) page1 trig=action button prio=0 through=False gfx= idx0 cond sw1=260 sw2=- cmds=2 ===
-=== EV005 后宫站位-乌菈 @(12,6) page0 trig=action button prio=1 through=True gfx=Actordot1 idx1 cond sw1=109 sw2=110 cmds=2 ===
-=== EV005 后宫站位-乌菈 @(12,6) page1 trig=action button prio=0 through=False gfx= idx0 cond sw1=260 sw2=- cmds=2 ===
-=== EV006 后宫站位-尼克丝 @(16,6) page0 trig=action button prio=1 through=True gfx=Actordot1 idx2 cond sw1=109 sw2=110 cmds=2 ===
-=== EV006 后宫站位-尼克丝 @(16,6) page1 trig=action button prio=0 through=False gfx= idx0 cond sw1=260 sw2=- cmds=2 ===
-=== EV007 后宫站位-缇蕾玛 @(12,8) page0 trig=action button prio=1 through=True gfx=Actordot1 idx3 cond sw1=109 sw2=110 cmds=2 ===
-=== EV007 后宫站位-缇蕾玛 @(12,8) page1 trig=action button prio=0 through=False gfx= idx0 cond sw1=260 sw2=- cmds=2 ===
-=== EV008 后宫站位-戴亚 @(17,8) page0 trig=action button prio=1 through=True gfx=Actordot1 idx4 cond sw1=109 sw2=113 cmds=2 ===
-=== EV008 后宫站位-戴亚 @(17,8) page1 trig=action button prio=0 through=False gfx= idx0 cond sw1=260 sw2=- cmds=2 ===
+=== EV004 后宫站位-拉比 @(14,6) page0 trig=action button prio=1 through=True gfx=Actordot1 idx0 dir2 cond sw1=109 sw2=110 cmds=2 ===
+=== EV004 后宫站位-拉比 @(14,6) page1 trig=action button prio=0 through=False gfx= idx0 dir2 cond sw1=260 sw2=- cmds=2 ===
+=== EV005 后宫站位-乌菈 @(13,6) page0 trig=action button prio=1 through=True gfx=Actordot1 idx1 dir2 cond sw1=109 sw2=110 cmds=2 ===
+=== EV005 后宫站位-乌菈 @(13,6) page1 trig=action button prio=0 through=False gfx= idx0 dir2 cond sw1=260 sw2=- cmds=2 ===
+=== EV006 后宫站位-尼克丝 @(15,6) page0 trig=action button prio=1 through=True gfx=Actordot1 idx2 dir2 cond sw1=109 sw2=110 cmds=2 ===
+=== EV006 后宫站位-尼克丝 @(15,6) page1 trig=action button prio=0 through=False gfx= idx0 dir2 cond sw1=260 sw2=- cmds=2 ===
+=== EV007 后宫站位-缇蕾玛 @(13,7) page0 trig=action button prio=1 through=True gfx=Actordot1 idx3 dir6 cond sw1=109 sw2=110 cmds=2 ===
+=== EV007 后宫站位-缇蕾玛 @(13,7) page1 trig=action button prio=0 through=False gfx= idx0 dir2 cond sw1=260 sw2=- cmds=2 ===
+=== EV008 后宫站位-戴亚 @(15,7) page0 trig=action button prio=1 through=True gfx=Actordot1 idx4 dir4 cond sw1=109 sw2=113 cmds=2 ===
+=== EV008 后宫站位-戴亚 @(15,7) page1 trig=action button prio=0 through=False gfx= idx0 dir2 cond sw1=260 sw2=- cmds=2 ===
 ```
