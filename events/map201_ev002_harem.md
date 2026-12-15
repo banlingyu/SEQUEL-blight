@@ -1,95 +1,274 @@
-# Map201 / EV002 - 后宫会合页 v3 (伪拉比前置 + 立绘切换 + face 修正)
+# Map201 / EV002 - 后宫会合页 v4 (原版节奏分段 + 伪拉比前置 + 归队隐藏 s260)
 
 ```
-=== EV002 page 7 (trigger autorun) ===
-  0| Wait: 15 frames
-  1| Show Picture 1: Talkactor01-5 at (160, 0)
-  2| Move Picture 1: to (160, 0) over 10 frames
-  3| Tint Screen: tone (-68, -68, -68, 0), 10 frames, wait
-  4| Play BGM: Theme1
-  5| Conditional Branch: switch 113 is ON
-  6|   Show Text (no face)
-  7|   "（偽ラビィ把\N[21]叫到了一旁。）"
-  8|   Fadeout Screen
-  9|   Erase Picture 1
- 10|   Show Picture 1: Talkactor05-2 at (160, 0)
- 11|   Move Picture 1: to (160, 0) over 10 frames
- 12|   Tint Screen: tone (-68, -68, -68, 0), 10 frames, wait
- 13|   Wait: 30 frames
- 14|   Fadein Screen
- 15|   Play BGM: Scene3
- 16|   Show Text (face 偽ラビィ[0])
- 17|   "那个啊，\N[21]。能陪我一会儿吗？就我们两个。"
- 18|   "我的身体里，几乎没有玛娜的呢——也就是半生半死的状态吧。"
- 19|   "那是因为我的生命被用作戴亚的动力了。戴亚在动的时候，我就动不了了。反过来也是一样的。"
- 20|   Show Picture 1: Talkactor05-7 at (160, 0)
- 21|   Show Text (face 偽ラビィ[0])
- 22|   "将能生成玛娜的人类作为机械的动力使用。我啊，以前就是被当作这种实验的材料的呢。"
- 23|   "……不过实验失败掉了。含我在内的实验材料就全部被废弃掉了。"
- 24|   "而其中，只有我和戴亚勉强活了下来。不过也已经到了极限，都无法动弹了呢……"
- 25|   Show Picture 1: Talkactor05-1 at (160, 0)
- 26|   Show Text (face 偽ラビィ[0])
- 27|   "……突然和你说这些，吓到了吗？但…我果然还是希望你知道呢。我啊……就只是这样的残次品呀。"
- 28|   "……你啊，真是的。为什么那么老好人了啦。"
- 29|   "你这么说的话，我也……会想活下去的啊。会不甘愿只当戴亚的能量来源的啊。"
- 30|   "\N[21]。那个答复……下次见面时告诉我吧。那时就可以决定一切了呢。我，会等着你的呢。"
- 31|   Fadeout Screen
- 32|   Erase Picture 1
- 33|   Wait: 30 frames
- 34|   Fadein Screen
- 35|   Play BGM: Theme1
- 36| End Branch
- 37| Show Text (face ラビィ[0])
- 38| "啊，\N[21]！太好了，你没事啊……！"
- 39| "……\N[21]，我啊。我从最初遇到你以来，就一直……就一直很在意你呢。"
- 40| "我想应该也有因为男人很珍惜吧。不过那种想法也只是一开始的时候哦。"
- 41| "我知道现在肯定已经不是因为那种原因了呢。诶嘿嘿。"
- 42| "真正的原因，等我们出去再告诉你！"
- 43| Show Picture 1: Talkactor02-5 at (160, 0)
- 44| Show Text (face ウーラ[0])
- 45| "\N[21]！你没事啊！"
- 46| "实际上有来所以帮大忙了呢。\!……我遇到麻烦的时候，\N[21]总是会来帮助我呢。"
- 47| "像现在也是一样，还有在旅人的休息处那次也是。要不是有\N[21]在的话，我……"
- 48| "……那个！平安出去之后，能两个人稍微聊一聊吗。有些……想告诉你的事情。"
- 49| Show Picture 1: Talkactor03-5 at (160, 0)
- 50| Show Text (face ニクス[0])
- 51| "\N[21]……！你没事……太好了。"
- 52| "……一直都是这样。\N[21]愿意和我在一起。有需要我……"
- 53| "……我也需要\N[21]。一直一直都需要。"
- 54| "……嗯嗯。后续等下次再说……现在就早点出去吧。"
- 55| Show Picture 1: Talkactor04-5 at (160, 0)
- 56| Show Text (face ティレマ[0])
- 57| "\N[21]先生！你没事啊，真是太好了……！"
- 58| "……是啊，很不安啊。\N[21]先生，我是……我是、很懦弱的人类来的。"
- 59| "是军中不该有的胆小鬼来的。所以才会，为了能变成大家能够依赖的人……"
- 60| "一直欺骗着自己活了过来。还自以为已经变强了。"
- 61| "……但是。最近，似乎我也终于找到属于自己的内心支柱了。"
- 62| "现在看到你的脸，听到你的声音，才终于发现了。"
- 63| Conditional Branch: switch 113 is ON
- 64|   Show Text (face ダイア[0])
- 65|   "结束了吗……吓到了？也用不着问啊。"
- 66|   "那家伙是个奇怪的家伙，取向也是。不过，是个好家伙啊……是应该获得幸福的存在。"
- 67|   "……就拜托你了。"
- 68| End Branch
- 69| Fadeout BGM (1)
- 70| Fadeout Screen
- 71| Erase Picture 1
- 72| Tint Screen: tone (0, 0, 0, 0), 10 frames, wait
- 73| Wait: 30 frames
- 74| Control Self Switch: A = ON
- 75| Fadein Screen
- 76| Play SE: Key
- 77| Wait: 30 frames
- 78| Show Text (face ラビィ[0])
- 79| "唔？刚才是不是有开锁一样的声音？"
- 80| "……是不是可以继续前进了呢。"
- 81| 
-=== EV002 page 8 (trigger action button) ===
+=== EV002 page 7 (trigger autorun, priority 1, through False) ===
+  0| Control Switches: switch 260 = OFF
+  1| Wait: 20 frames
+  2| Set Move Route: player
+  3| > Move Up
+  4| > Move Up
+  5| > Move Up
+  6| > Move Up
+  7| > Move Up
+  8| > Move Up
+  9| > Move Up
+ 10| Conditional Branch: switch 113 is ON
+ 11|   Show Text (no face)
+ 12|   "（偽ラビィ把\N[21]叫到了一旁。）"
+ 13|   Fadeout Screen
+ 14|   Show Picture 1: Talkactor05-2 at (160, 0)
+ 15|   Tint Screen: tone (-68, -68, -68, 0), 1 frames, wait
+ 16|   Wait: 60 frames
+ 17|   Fadein Screen
+ 18|   Play BGM: Scene3
+ 19|   Show Text (face 偽ラビィ[0])
+ 20|   "耶——。"
+ 21|   Show Text (no face)
+ 22|   "伪拉比突然出现在了\N[21]面前。"
+ 23|   Show Choices: 怎么回事 / 戴亚是伪拉比来的吗
+ 24|   When ""
+ 25|     Show Text (face 偽ラビィ[0])
+ 26|     "吓到了？"
+ 27|     "其实我就是戴亚的真身！"
+ 28|     Show Text (face 偽ラビィ[0])
+ 29|     "……什么的是骗你的啦。"
+ 30|     "我和戴亚的关系的话，稍稍有些复杂呢。"
+ 31|     
+ 32|   When ""
+ 33|     Show Text (face 偽ラビィ[0])
+ 34|     "嗯……有点不对吧。"
+ 35|     "戴亚是戴亚，我是我哟。"
+ 36|     "完全是不一样的存在。"
+ 37|     
+ 38|   End Choices
+ 39|   Show Picture 1: Talkactor05-1 at (160, 0)
+ 40|   Show Text (face 偽ラビィ[0])
+ 41|   "那个啊，\N[21]。"
+ 42|   "我的身体里，几乎没有玛娜的呢——"
+ 43|   "也就是半生半死的状态吧。"
+ 44|   Show Text (face 偽ラビィ[0])
+ 45|   "要问原因的话，"
+ 46|   "那是因为我的生命被用作戴亚的动力了。"
+ 47|   "戴亚在动的时候，我就动不了了。"
+ 48|   "反过来也是一样的。"
+ 49|   Show Text (face 偽ラビィ[0])
+ 50|   "将能生成玛娜的人类"
+ 51|   "作为机械的动力使用。"
+ 52|   "我啊，以前就是被当作这种实验的材料的呢。"
+ 53|   Show Picture 1: Talkactor05-7 at (160, 0)
+ 54|   Show Text (face 偽ラビィ[0])
+ 55|   "不过实验失败掉了。"
+ 56|   "可能是因为用了人类的玛娜吧，"
+ 57|   "以我作为动力源的机械们，都一点不像机械……"
+ 58|   Show Text (face 偽ラビィ[0])
+ 59|   "……就像有自我意识的戴亚那样呢。"
+ 60|   "也就是说，它们并不会服从于人类呢。"
+ 61|   "所以含我在内的实验材料就全部被废弃掉了。"
+ 62|   Show Text (face 偽ラビィ[0])
+ 63|   "而其中，只有我和戴亚勉强活了下来。"
+ 64|   "不过也已经到了极限，都无法动弹了呢……"
+ 65|   "然后就是那时，拉比意外出现了。"
+ 66|   Show Text (face 偽ラビィ[0])
+ 67|   "那时我决定要以戴亚优先。"
+ 68|   "那时有些自暴自弃了呢，觉得自己这种人得救也没用呀。"
+ 69|   "所以当时的我，在拉比看来应该是已经死掉了的呢。"
+ 70|   Show Picture 1: Talkactor05-1 at (160, 0)
+ 71|   Show Text (face 偽ラビィ[0])
+ 72|   "但是，拉比连同我也一起救了——我马上就逃走了。"
+ 73|   "因为，戴亚才是有用的那一个嘛。"
+ 74|   Show Text (face 偽ラビィ[0])
+ 75|   "我那时的想法可没错哦。"
+ 76|   "实际上戴亚至今都一直是拉比的好搭档呢。"
+ 77|   "所以我也只要能维持戴亚的能源就好。"
+ 78|   Show Picture 1: Talkactor05-7 at (160, 0)
+ 79|   Show Text (face 偽ラビィ[0])
+ 80|   "只是，戴亚好像倒并不这么想呢。"
+ 81|   "虽然他也尊重了我的意志，一言不发地"
+ 82|   "和拉比一起走了……"
+ 83|   Show Text (face 偽ラビィ[0])
+ 84|   "但只要拉比在家，安全的时候他就会停止自己的机能，"
+ 85|   "让我也能够复苏过来。"
+ 86|   "明明只是机械……还这么顾虑我。"
+ 87|   Show Picture 1: Talkactor05-2 at (160, 0)
+ 88|   Show Text (face 偽ラビィ[0])
+ 89|   "……突然和你说这些，吓到了吗？"
+ 90|   "但…我果然还是希望你知道呢。"
+ 91|   "我啊……就只是这样的残次品呀。"
+ 92|   Show Text (face 偽ラビィ[0])
+ 93|   "呼呼……对我失望了吗。"
+ 94|   "不过这样倒也是没办法的呢……"
+ 95|   Show Choices: 能更了解伪拉比很开心 / 抱紧他
+ 96|   When ""
+ 97|     Show Picture 1: Talkactor05-5 at (160, 0)
+ 98|     Show Text (face 偽ラビィ[0])
+ 99|     "诶……？"
+100|     Show Text (face 偽ラビィ[0])
+101|     "…………"
+102|     Show Picture 1: Talkactor05-2 at (160, 0)
+103|     Show Text (face 偽ラビィ[0])
+104|     "……你啊，真是的。"
+105|     "为什么那么老好人了啦。"
+106|     Show Text (face 偽ラビィ[0])
+107|     "你这么说的话，我也……会想活下去的啊。"
+108|     "会不甘愿只当戴亚的能量来源的啊。"
+109|     Show Text (face 偽ラビィ[0])
+110|     "\N[21]。"
+111|     "那个答复……下次见面时告诉我吧。"
+112|     "那时就可以决定一切了呢。"
+113|     Show Text (face 偽ラビィ[0])
+114|     "我，会等着你的呢。"
+115|     
+116|   When ""
+117|     Show Picture 1: Talkactor05-5 at (160, 0)
+118|     Show Text (face 偽ラビィ[0])
+119|     "啊……"
+120|     Show Picture 1: Talkactor05-8 at (160, 0)
+121|     Show Text (face 偽ラビィ[0])
+122|     "\N[21]……不行的啦。"
+123|     "被这样对待的话，我会……想要活下去的呀。"
+124|     "会不甘愿只当戴亚的能量来源的啊。"
+125|     Show Picture 1: Talkactor05-2 at (160, 0)
+126|     Show Text (face 偽ラビィ[0])
+127|     "……那个啊。"
+128|     "回应，等下次见面时告诉我吧"
+129|     "那样就双方都能下定决心了呢……"
+130|     
+131|   End Choices
+132|   Fadeout BGM (1)
+133|   Fadeout Screen
+134|   Erase Picture 1
+135|   Tint Screen: tone (0, 0, 0, 0), 1 frames, wait
+136|   Wait: 60 frames
+137|   Fadein Screen
+138| End Branch
+139| Show Picture 1: Talkactor01-5 at (160, 0)
+140| Tint Screen: tone (-68, -68, -68, 0), 10 frames, wait
+141| Move Picture 1: to (160, 0) over 10 frames
+142| Play BGM: Theme1
+143| Show Text (face ラビィ[0])
+144| "啊，\N[21]！"
+145| "太好了，你没事啊……！"
+146| Show Picture 1: Talkactor01-6 at (160, 0)
+147| Show Text (face ラビィ[0])
+148| "这前面的门踢都踢不开，"
+149| "\N[21]来的那扇门也打不开……"
+150| "完全是被封死在这里面来着呢。"
+151| Show Picture 1: Talkactor01-2 at (160, 0)
+152| Show Text (face ラビィ[0])
+153| "……\N[21]，我啊。"
+154| "我从最初遇到你以来，就一直……"
+155| "……就一直很在意你呢。"
+156| Show Text (face ラビィ[0])
+157| "……诶嘿嘿。"
+158| "真正的原因，等我们出去再告诉你！"
+159| Show Picture 1: Talkactor02-5 at (160, 0)
+160| Show Text (face ウーラ[0])
+161| "啊，\N[21]！你没事啊！"
+162| Show Picture 1: Talkactor02-1 at (160, 0)
+163| Show Text (face ウーラ[0])
+164| "这前面的门也不知是锁住了还是坏掉了，"
+165| "怎么样都打不开。"
+166| "……\N[21]来的门也打不开哟。"
+167| Show Picture 1: Talkactor02-2 at (160, 0)
+168| Show Text (face ウーラ[0])
+169| "实际上有来所以帮大忙了呢。\!"
+170| "……我遇到麻烦的时候，"
+171| "\N[21]总是会来帮助我呢。"
+172| Show Picture 1: Talkactor02-3 at (160, 0)
+173| Show Text (face ウーラ[0])
+174| "……那个！"
+175| "平安出去之后，能两个人稍微聊一聊吗。"
+176| "有些……想告诉你的事情。"
+177| Show Text (face ウーラ[0])
+178| "现、现在说不出口的啦。"
+179| "现在就专心想办法逃出这里吧！"
+180| Show Picture 1: Talkactor03-5 at (160, 0)
+181| Show Text (face ニクス[0])
+182| "\N[21]……！你没事……太好了。"
+183| Show Picture 1: Talkactor03-7 at (160, 0)
+184| Show Text (face ニクス[0])
+185| "这个门打不开……"
+186| "\N[21]来的门也打不开。"
+187| "我还以为……要被一直关在这里了呢。"
+188| Show Picture 1: Talkactor03-2 at (160, 0)
+189| Show Text (face ニクス[0])
+190| "但是，\N[21]来了。"
+191| "来找到我了……"
+192| Show Text (face ニクス[0])
+193| "……一直都是这样。"
+194| "\N[21]愿意和我在一起。"
+195| "有需要我……"
+196| Show Picture 1: Talkactor03-3 at (160, 0)
+197| Show Text (face ニクス[0])
+198| "……我也需要\N[21]。"
+199| "一直一直都需要。"
+200| "所以，那个……"
+201| Show Picture 1: Talkactor03-6 at (160, 0)
+202| Show Text (face ニクス[0])
+203| "……嗯嗯。"
+204| "后续等下次再说……"
+205| "现在就早点出去吧。"
+206| Show Picture 1: Talkactor04-5 at (160, 0)
+207| Show Text (face ティレマ[0])
+208| "\N[21]先生！你没事啊，真是太好了……！"
+209| Show Picture 1: Talkactor04-1 at (160, 0)
+210| Show Text (face ティレマ[0])
+211| "就我个人来说情况倒确实是变好了就是了呢。"
+212| "刚才那种被关在这里的处境……"
+213| "很让人……不安呢。"
+214| Show Picture 1: Talkactor04-4 at (160, 0)
+215| Show Text (face ティレマ[0])
+216| "……是啊，很不安啊。"
+217| "\N[21]先生，我是……我是、很懦弱的人类来的。"
+218| "是军中不该有的胆小鬼来的。"
+219| Show Text (face ティレマ[0])
+220| "所以才会，为了能变成大家能够依赖的人……"
+221| "一直欺骗着自己活了过来。"
+222| "还自以为已经变强了。"
+223| Show Picture 1: Talkactor04-2 at (160, 0)
+224| Show Text (face ティレマ[0])
+225| "……但是。"
+226| "最近，似乎我也终于找到属于自己的内心支柱了。"
+227| "现在看到你的脸，听到你的声音，才终于发现了。"
+228| Show Text (face ティレマ[0])
+229| "好了，\N[21]先生。"
+230| "我们出去这里吧。"
+231| Conditional Branch: switch 113 is ON
+232|   Erase Picture 1
+233|   Show Text (face ダイア[0])
+234|   "……结束了吗。"
+235|   "那家伙是个奇怪的家伙，取向也是。"
+236|   "不过，是个好家伙啊……是应该获得幸福的存在。"
+237|   Show Text (face ダイア[0])
+238|   "……就拜托你了。"
+239| End Branch
+240| Fadeout BGM (1)
+241| Fadeout Screen
+242| Erase Picture 1
+243| Tint Screen: tone (0, 0, 0, 0), 1 frames, wait
+244| Wait: 60 frames
+245| Control Self Switch: A = ON
+246| Control Switches: switch 260 = ON
+247| Fadein Screen
+248| Play SE: Key
+249| Wait: 30 frames
+250| Show Balloon Icon: player, balloon 2, wait
+251| Show Text (face ラビィ[0])
+252| "唔？"
+253| "刚才是不是有开锁一样的声音？"
+254| "是不是可以继续前进了呢？"
+255| 
+=== EV002 page 8 (trigger action button, priority 0, through False) ===
   0| Wait: 1 frames
   1| 
-=== EV004 后宫站位-拉比 @(12,12) Actordot1 idx0 cond sw109/sw110 ===
-=== EV005 后宫站位-乌菈 @(14,12) Actordot1 idx1 cond sw109/sw110 ===
-=== EV006 后宫站位-尼克丝 @(16,12) Actordot1 idx2 cond sw109/sw110 ===
-=== EV007 后宫站位-缇蕾玛 @(11,11) Actordot1 idx3 cond sw109/sw110 ===
-=== EV008 后宫站位-戴亚 @(17,11) Actordot1 idx4 cond sw109/sw113 ===
+=== EV004 后宫站位-拉比 @(14,6) page0 trig=action button prio=1 through=True gfx=Actordot1 idx0 cond sw1=109 sw2=110 cmds=2 ===
+=== EV004 后宫站位-拉比 @(14,6) page1 trig=action button prio=0 through=False gfx= idx0 cond sw1=260 sw2=- cmds=2 ===
+=== EV005 后宫站位-乌菈 @(12,6) page0 trig=action button prio=1 through=True gfx=Actordot1 idx1 cond sw1=109 sw2=110 cmds=2 ===
+=== EV005 后宫站位-乌菈 @(12,6) page1 trig=action button prio=0 through=False gfx= idx0 cond sw1=260 sw2=- cmds=2 ===
+=== EV006 后宫站位-尼克丝 @(16,6) page0 trig=action button prio=1 through=True gfx=Actordot1 idx2 cond sw1=109 sw2=110 cmds=2 ===
+=== EV006 后宫站位-尼克丝 @(16,6) page1 trig=action button prio=0 through=False gfx= idx0 cond sw1=260 sw2=- cmds=2 ===
+=== EV007 后宫站位-缇蕾玛 @(12,8) page0 trig=action button prio=1 through=True gfx=Actordot1 idx3 cond sw1=109 sw2=110 cmds=2 ===
+=== EV007 后宫站位-缇蕾玛 @(12,8) page1 trig=action button prio=0 through=False gfx= idx0 cond sw1=260 sw2=- cmds=2 ===
+=== EV008 后宫站位-戴亚 @(17,8) page0 trig=action button prio=1 through=True gfx=Actordot1 idx4 cond sw1=109 sw2=113 cmds=2 ===
+=== EV008 后宫站位-戴亚 @(17,8) page1 trig=action button prio=0 through=False gfx= idx0 cond sw1=260 sw2=- cmds=2 ===
 ```
