@@ -7943,9 +7943,9 @@ map:204/event:13/page:2/cmd:243	真是的。连\\N[21]先生也……\n拉比，
 map:204/event:13/page:2/cmd:247	啊、嗯！\n那就拿出归乡之石……嘿呀！
 map:205/display_name	坠落的月亮
 map:206/display_name	终结
-map:206/event:1/page:0/cmd:64	要保存吗？
-map:206/event:1/page:0/cmd:66/choice:0	保存
-map:206/event:1/page:0/cmd:66/choice:1	不保存
+map:206/event:1/page:0/cmd:69	要保存吗？
+map:206/event:1/page:0/cmd:71/choice:0	保存
+map:206/event:1/page:0/cmd:71/choice:1	不保存
 map:207/display_name	中心城海文
 map:207/event:2/page:0/cmd:0	亚可：你、你要做什么……\n　　　招呼都不打就闯进别人家里……
 map:207/event:2/page:0/cmd:3	亚可：……呃，男、男人！？\n　　　讨厌—！　要被侵犯了—！
@@ -23026,6 +23026,13 @@ common_events:276/cmd:50	啊哇哇哇……这、这孩子好危险！\n我、�
 common_events:276/cmd:54	啊。\n等等—。
 common_events:276/cmd:57	再见—！
 common_events:276/cmd:60	等等—。
+common_events:280/cmd:8	……大家都到齐了呢。\n能这样一起走到最后，真的很开心。
+common_events:280/cmd:11	嗯！　虽然发生了很多事……\n但果然还是大家一起最好了。
+common_events:280/cmd:14	……这样就好。\n有大家在，哪里都能回去。
+common_events:280/cmd:17	真是的，一开始完全没想到会变成这样。\n不过，这样的结局也不错呢。
+common_events:280/cmd:20	大家都平安，那就够了。\n……包括我在内。
+common_events:280/cmd:23	包围着\\N[21]的，是再也熟悉不过的伙伴们。
+common_events:280/cmd:25	那么——\n接下来也要一直在一起哦？
 troops:2/page:1/cmd:0	小心点拉比。\n下一发可能会很疼哦。
 troops:31/page:1/cmd:0	法尔托加：好痛……人类居然会这么强吗！
 troops:74/page:1/cmd:0	好了福尔米德，动手吧。

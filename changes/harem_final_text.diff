@@ -1,0 +1,21 @@
+--- dialogues.tsv (before)
++++ dialogues.tsv (after harem)
+@@ -7945,5 +7945,5 @@
+ map:206/display_name	终结
+-map:206/event:1/page:0/cmd:64	要保存吗？
+-map:206/event:1/page:0/cmd:66/choice:0	保存
+-map:206/event:1/page:0/cmd:66/choice:1	不保存
++map:206/event:1/page:0/cmd:69	要保存吗？
++map:206/event:1/page:0/cmd:71/choice:0	保存
++map:206/event:1/page:0/cmd:71/choice:1	不保存
+ map:207/display_name	中心城海文
+@@ -23028,2 +23028,9 @@
+ common_events:276/cmd:60	等等—。
++common_events:280/cmd:8	……大家都到齐了呢。\n能这样一起走到最后，真的很开心。
++common_events:280/cmd:11	嗯！　虽然发生了很多事……\n但果然还是大家一起最好了。
++common_events:280/cmd:14	……这样就好。\n有大家在，哪里都能回去。
++common_events:280/cmd:17	真是的，一开始完全没想到会变成这样。\n不过，这样的结局也不错呢。
++common_events:280/cmd:20	大家都平安，那就够了。\n……包括我在内。
++common_events:280/cmd:23	包围着\\N[21]的，是再也熟悉不过的伙伴们。
++common_events:280/cmd:25	那么——\n接下来也要一直在一起哦？
+ troops:2/page:1/cmd:0	小心点拉比。\n下一发可能会很疼哦。
