@@ -1,15 +1,137 @@
 {
   "checks_run": [
     "map tree, map properties and encounters",
-    "event command structure and references (plus every common event and troop page, which belong to the project rather than to a map)"
+    "event command structure and references (plus every common event and troop page, which belong to the project rather than to a map)",
+    "graphic and audio file references",
+    "database cross-references"
   ],
   "maps_examined": 429,
   "counts": {
     "error": 0,
-    "warning": 1,
+    "warning": 11,
     "info": 0
   },
   "findings": [
+    {
+      "severity": "warning",
+      "rule": "asset_case_mismatch",
+      "message": "\"town1\" is spelled \"Town1\" in Audio/BGM. Windows ignores the difference, so this loads while you develop and fails on a case-sensitive filesystem. Rename one of them to match.",
+      "where": "map 4 field bgm",
+      "location": {
+        "kind": "map",
+        "map_id": 4,
+        "field": "bgm"
+      },
+      "checked": "exact file names in Audio/BGM"
+    },
+    {
+      "severity": "warning",
+      "rule": "asset_case_mismatch",
+      "message": "\"town1\" is spelled \"Town1\" in Audio/BGM. Windows ignores the difference, so this loads while you develop and fails on a case-sensitive filesystem. Rename one of them to match.",
+      "where": "map 7 field bgm",
+      "location": {
+        "kind": "map",
+        "map_id": 7,
+        "field": "bgm"
+      },
+      "checked": "exact file names in Audio/BGM"
+    },
+    {
+      "severity": "warning",
+      "rule": "asset_case_mismatch",
+      "message": "\"town1\" is spelled \"Town1\" in Audio/BGM. Windows ignores the difference, so this loads while you develop and fails on a case-sensitive filesystem. Rename one of them to match.",
+      "where": "map 8 field bgm",
+      "location": {
+        "kind": "map",
+        "map_id": 8,
+        "field": "bgm"
+      },
+      "checked": "exact file names in Audio/BGM"
+    },
+    {
+      "severity": "warning",
+      "rule": "asset_case_mismatch",
+      "message": "\"town1\" is spelled \"Town1\" in Audio/BGM. Windows ignores the difference, so this loads while you develop and fails on a case-sensitive filesystem. Rename one of them to match.",
+      "where": "map 9 field bgm",
+      "location": {
+        "kind": "map",
+        "map_id": 9,
+        "field": "bgm"
+      },
+      "checked": "exact file names in Audio/BGM"
+    },
+    {
+      "severity": "warning",
+      "rule": "asset_case_mismatch",
+      "message": "\"town1\" is spelled \"Town1\" in Audio/BGM. Windows ignores the difference, so this loads while you develop and fails on a case-sensitive filesystem. Rename one of them to match.",
+      "where": "map 207 field bgm",
+      "location": {
+        "kind": "map",
+        "map_id": 207,
+        "field": "bgm"
+      },
+      "checked": "exact file names in Audio/BGM"
+    },
+    {
+      "severity": "warning",
+      "rule": "asset_case_mismatch",
+      "message": "\"town1\" is spelled \"Town1\" in Audio/BGM. Windows ignores the difference, so this loads while you develop and fails on a case-sensitive filesystem. Rename one of them to match.",
+      "where": "map 209 field bgm",
+      "location": {
+        "kind": "map",
+        "map_id": 209,
+        "field": "bgm"
+      },
+      "checked": "exact file names in Audio/BGM"
+    },
+    {
+      "severity": "warning",
+      "rule": "asset_case_mismatch",
+      "message": "\"town1\" is spelled \"Town1\" in Audio/BGM. Windows ignores the difference, so this loads while you develop and fails on a case-sensitive filesystem. Rename one of them to match.",
+      "where": "map 289 field bgm",
+      "location": {
+        "kind": "map",
+        "map_id": 289,
+        "field": "bgm"
+      },
+      "checked": "exact file names in Audio/BGM"
+    },
+    {
+      "severity": "warning",
+      "rule": "asset_case_mismatch",
+      "message": "\"town1\" is spelled \"Town1\" in Audio/BGM. Windows ignores the difference, so this loads while you develop and fails on a case-sensitive filesystem. Rename one of them to match.",
+      "where": "map 307 field bgm",
+      "location": {
+        "kind": "map",
+        "map_id": 307,
+        "field": "bgm"
+      },
+      "checked": "exact file names in Audio/BGM"
+    },
+    {
+      "severity": "warning",
+      "rule": "asset_case_mismatch",
+      "message": "\"town1\" is spelled \"Town1\" in Audio/BGM. Windows ignores the difference, so this loads while you develop and fails on a case-sensitive filesystem. Rename one of them to match.",
+      "where": "map 313 field bgm",
+      "location": {
+        "kind": "map",
+        "map_id": 313,
+        "field": "bgm"
+      },
+      "checked": "exact file names in Audio/BGM"
+    },
+    {
+      "severity": "warning",
+      "rule": "asset_case_mismatch",
+      "message": "\"town1\" is spelled \"Town1\" in Audio/BGM. Windows ignores the difference, so this loads while you develop and fails on a case-sensitive filesystem. Rename one of them to match.",
+      "where": "map 341 field bgm",
+      "location": {
+        "kind": "map",
+        "map_id": 341,
+        "field": "bgm"
+      },
+      "checked": "exact file names in Audio/BGM"
+    },
     {
       "severity": "warning",
       "rule": "missing_graphic",

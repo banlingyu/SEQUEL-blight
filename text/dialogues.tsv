@@ -7490,6 +7490,7 @@ map:200/event:2/page:0/cmd:68/choice:1	仔细一看发现搞错了
 map:200/event:2/page:0/cmd:71	缇蕾玛在门对面。\n去会合吧。
 map:200/event:2/page:0/cmd:81/choice:0	是戴亚在 if(v[281] >= 5)
 map:200/event:2/page:0/cmd:81/choice:1	是错觉，没有人在
+map:200/event:2/page:0/cmd:81/choice:2	好像不止一个人 if(v[153] >= 2000 && v[154] >= 2000 && v[155] >= 2000 && v[156] >= 2000)
 map:200/event:2/page:0/cmd:84	你确定门对面的是戴亚吗？\n\\C[2]※这是很重要的选项。\\C[0]
 map:200/event:2/page:0/cmd:87/choice:0	确定是戴亚 if(v[157] >= 2000)
 map:200/event:2/page:0/cmd:87/choice:1	仔细一看发现搞错了
@@ -7498,6 +7499,17 @@ map:200/event:2/page:0/cmd:101	你确定门对面没有人在吗？\n\\C[2]※�
 map:200/event:2/page:0/cmd:104/choice:0	没有人在
 map:200/event:2/page:0/cmd:104/choice:1	仔细一看发现搞错了
 map:200/event:2/page:0/cmd:107	门对面一个人都没有。\n……但也没有其他路。继续前进吧。
+map:200/event:2/page:0/cmd:118/choice:0	四个人（不含戴亚）
+map:200/event:2/page:0/cmd:118/choice:1	五个人（含戴亚）
+map:200/event:2/page:0/cmd:120/choice:0	确认是四个人
+map:200/event:2/page:0/cmd:120/choice:1	好像不是
+map:200/event:2/page:0/cmd:123	大家都在门对面。\n去会合吧。
+map:200/event:2/page:0/cmd:130/choice:0	确认是五个人
+map:200/event:2/page:0/cmd:130/choice:1	好像不是
+map:200/event:2/page:0/cmd:133	大家都在门对面。\n去会合吧。
+map:200/event:2/page:0/cmd:141/choice:0	确认是四个人
+map:200/event:2/page:0/cmd:141/choice:1	好像不是
+map:200/event:2/page:0/cmd:144	大家都在门对面。\n去会合吧。
 map:201/display_name	坠落的月亮
 map:201/event:2/page:1/cmd:16	啊，\\N[21]！\n太好了，你没事啊……！
 map:201/event:2/page:1/cmd:19/choice:0	拉比也没事呢，太好了
