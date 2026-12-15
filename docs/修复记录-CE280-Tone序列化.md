@@ -35,3 +35,20 @@ VX Ace 引擎要求 Tone 是 `_dump`/`_load` 的用户定义对象（Marshal 类
 ## 影响范围
 仅 CE280 的 3 处色调参数。其余后宫改造（M200/M201/M202/M206 的开关、变量、选项、
 脚本条件、幸福之石）经扫描均无 Tone/Color 类型问题，不受影响。
+
+
+## 追加修复（同日）：M206 结局演出里的第二个坏 Tone
+
+live 实机测试时，teleport 到 M206 再次触发 `dump format error`，但到 M200/201/202 正常。
+二分定位发现：M206/EV001 的结局演出段（我加的后宫 gate 一并引入的色调变化命令 code 223）
+也有 1 处 `RubyObject(cls='Tone')`，与 CE280 同类问题。之前的浅层扫描因 RubyHash 遍历方式漏检了它。
+
+修复脚本升级为 `.workbuddy/tools/fix_all_tone.py`，递归遍历所有命令参数，
+在正式项目、验证副本、GitHub 仓库三处各修复 1 处（共 2 处），备份在
+`.workbuddy/backups/tone_fix_all/`。
+
+### 最终验证（live 实机）
+- 同一 server 进程内依次 teleport 到 M200 / M201 / M202 / M206 / M49：**全部 OK**，无 dump error。
+- 这正是"握手卡住"的根因链：坏 Tone 使 Ruby 引擎在加载 CommonEvents / Map206 时抛错，
+  游戏停在错误对话框，`Graphics.update` 不执行 → bridge 的 ready 标记永远写不出 → 握手超时。
+  修复后 live start 4 秒即完成握手（frame=1, scene=Scene_Map），证实了这条因果链。
