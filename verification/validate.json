@@ -8,7 +8,7 @@
   "maps_examined": 429,
   "counts": {
     "error": 0,
-    "warning": 11,
+    "warning": 13,
     "info": 0
   },
   "findings": [
@@ -144,6 +144,33 @@
         "field": "tileset_names"
       },
       "checked": "108 files in Graphics/Tilesets and any located RTP"
+    },
+    {
+      "severity": "warning",
+      "rule": "missing_graphic",
+      "message": "\"伪ラビィ\" is not in Graphics/Faces. Add the file, or point the reference at one that is there.",
+      "where": "map 201 event 2 (EV002) page 7 command 38",
+      "location": {
+        "kind": "map_event",
+        "map_id": 201,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 7,
+        "index": 38
+      },
+      "checked": "34 files in Graphics/Faces and any located RTP"
+    },
+    {
+      "severity": "warning",
+      "rule": "missing_graphic",
+      "message": "\"伪ラビィ\" is not in Graphics/Faces. Add the file, or point the reference at one that is there.",
+      "where": "common event 280 command 30",
+      "location": {
+        "kind": "common_event",
+        "index": 30,
+        "entry_id": 280
+      },
+      "checked": "34 files in Graphics/Faces and any located RTP"
     }
   ],
   "findings_truncated": false,

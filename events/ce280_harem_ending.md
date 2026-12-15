@@ -1,64 +1,74 @@
-# Common Event 280 - エンディング：ハーレム (harem ending)
+# Common Event 280 - エンディング：ハーレム (harem ending, enriched v2)
 
 ```
-  0| Fadeout Screen
-  1| Change Transparency (0)
-  2| Change Map Name Display (1)
-  3| Transfer Player: map 290 at (10, 8)
-  4| Show Picture 1: Talkactor01-2 at (160, 0)
-  5| Tint Screen: tone <Tone>, 10 frames, wait
-  6| Move Picture 1: to (160, 0) over 10 frames, wait
-  7| Fadein Screen
-  8| Show Text (face ラビィ[0])
-  9| "……大家都到齐了呢。"
- 10| "能这样一起走到最后，真的很开心。"
- 11| Show Text (face ウーラ[0])
- 12| "嗯！　虽然发生了很多事……"
- 13| "但果然还是大家一起最好了。"
- 14| Show Text (face ニクス[0])
- 15| "……这样就好。"
- 16| "有大家在，哪里都能回去。"
- 17| Show Text (face ティレマ[0])
- 18| "真是的，一开始完全没想到会变成这样。"
- 19| "不过，这样的结局也不错呢。"
- 20| Show Text (face ダイア[0])
- 21| "大家都平安，那就够了。"
- 22| "……包括我在内。"
- 23| Show Text (no face)
- 24| "包围着\N[21]的，是再也熟悉不过的伙伴们。"
- 25| Show Text (face ラビィ[0])
- 26| "那么——"
- 27| "接下来也要一直在一起哦？"
- 28| Play SE: Heal7
- 29| Tint Screen: tone <Tone>, 10 frames, wait
- 30| Fadein Screen
- 31| Conditional Branch: switch 113 is OFF
- 32|   Control Switches: switch 221 = ON
- 33|   Control Switches: switch 222 = ON
- 34|   Control Switches: switch 223 = ON
- 35|   Control Switches: switch 224 = ON
- 36|   Control Variables: variable 26 += 20
- 37|   Control Variables: variable 27 += 20
- 38|   Control Variables: variable 28 += 20
- 39|   Control Variables: variable 29 += 20
- 40| Else
- 41|   Control Switches: switch 221 = ON
- 42|   Control Switches: switch 222 = ON
- 43|   Control Switches: switch 223 = ON
- 44|   Control Switches: switch 224 = ON
- 45|   Control Switches: switch 225 = ON
- 46|   Control Variables: variable 26 += 20
- 47|   Control Variables: variable 27 += 20
- 48|   Control Variables: variable 28 += 20
- 49|   Control Variables: variable 29 += 20
- 50|   Control Variables: variable 30 += 20
- 51| End Branch
- 52| Fadeout BGM (1)
- 53| Fadeout Screen
- 54| Erase Picture 1
- 55| Change Transparency (1)
- 56| Tint Screen: tone <Tone>, 1 frames, wait
- 57| Fadein Screen
- 58| Wait: 120 frames
- 59| 
+  cmd 221 []
+  cmd 211 [0]
+  cmd 281 [1]
+  cmd 201 [0, 290, 10, 8, 2, 0]
+  cmd 231 [1, 'Talkactor01-2', 0, 0, 160, 0, 100, 100, 0, 0]
+  cmd 223 [{'__class__': 'Tone', 'red': -68.0, 'green': -68.0, 'blue':
+  cmd 232 [1, None, 0, 0, 160, 0, 100, 100, 255, 0, 10, True]
+  cmd 222 []
+Show Text (face ラビィ)
+  "……大家都到齐了呢。"
+  "能这样一起走到最后，真的很开心。"
+  "我之前说过，会告诉你我这么在意你的真正原因。"
+  "现在就在这里说吧——我喜欢你，\N[21]。"
+Show Text (face ウーラ)
+  "嗯！　虽然发生了很多事……"
+  "但果然还是大家一起最好了。"
+  "我说过有想告诉你的事……就是，想一直和你在一起。"
+  "不要变得疏远哦，答应我。"
+Show Text (face ニクス)
+  "……这样就好。"
+  "有大家在，哪里都能回去。"
+  "我喜欢\N[21]。这份心情，不会输给任何人。"
+Show Text (face ティレマ)
+  "真是的，一开始完全没想到会变成这样。"
+  "我是个胆小鬼……但找到了内心的支柱。"
+  "\N[21]先生，我……最喜欢你了。说出来了呢。"
+Conditional Branch: switch 113 ON
+Show Text (face ダイア)
+  "大家都平安，那就够了。……包括我在内。"
+  "那家伙也终于能好好活下去了。"
+Show Text (face 伪ラビィ)
+  "……身体也好，性别也好，都怎样都好了啦。"
+  "最喜欢你了。这次，不再只是戴亚的能量来源。"
+  cmd 412 []
+Show Text (face none)
+  "包围着\N[21]的，是再也熟悉不过的伙伴们。"
+Show Text (face ラビィ)
+  "那么——"
+  "接下来也要一直在一起哦？"
+  cmd 250 [{'__class__': 'RPG::SE', 'name': 'Heal7', 'pitch': 100, 'vo
+  cmd 223 [{'__class__': 'Tone', 'red': -68.0, 'green': -68.0, 'blue':
+  cmd 222 []
+Conditional Branch: switch 113 OFF
+  Control Switch: 221 = ON
+  Control Switch: 222 = ON
+  Control Switch: 223 = ON
+  Control Switch: 224 = ON
+  cmd 122 [26, 26, 1, 0, 20]
+  cmd 122 [27, 27, 1, 0, 20]
+  cmd 122 [28, 28, 1, 0, 20]
+  cmd 122 [29, 29, 1, 0, 20]
+  cmd 411 []
+  Control Switch: 221 = ON
+  Control Switch: 222 = ON
+  Control Switch: 223 = ON
+  Control Switch: 224 = ON
+  Control Switch: 225 = ON
+  cmd 122 [26, 26, 1, 0, 20]
+  cmd 122 [27, 27, 1, 0, 20]
+  cmd 122 [28, 28, 1, 0, 20]
+  cmd 122 [29, 29, 1, 0, 20]
+  cmd 122 [30, 30, 1, 0, 20]
+  cmd 412 []
+  cmd 242 [1]
+  cmd 221 []
+  cmd 235 [1]
+  cmd 211 [1]
+  cmd 223 [{'__class__': 'Tone', 'red': -255.0, 'green': -255.0, 'blue
+  cmd 222 []
+  cmd 230 [120]
 ```
