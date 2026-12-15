@@ -47,3 +47,16 @@
 - 脚本扩充槽 160「1.20 選択肢拡張」把两组 Show Choices 合并为一个最多 8 项窗口，新增第 7 项在上限内。
 - 文本导出 26753 → 26765，**新增 12 条、删除 0、改动 0**；全量校验 429 地图 error 0（warning 均为既存资源问题）。
 - 只写入 `Data/Map200.rvdata2`；修改前副本在 `before/Data/Map200.rvdata2`；新增选项是纯事件命令，不改图片/音频/exe。
+
+
+---
+
+### 第二步：M201 门后对话全员出场
+
+四个提交 `edit: M201 door dialogue - flatten to parallel ifs`：
+
+- 位置：地图 201「坠落的月亮」→ EV003 → page 0。
+- 原版是 5 层嵌套互斥 `if/else`（s109→s110→s111→s112→s113），门后只选 1 人时只触发 1 段对话。
+- 改成 5 个**并列独立 if**：单人线只开 1 个开关 → 行为与原版完全一致；后宫线开 4/5 个开关 → 对应人物依次发言。
+- **台词一字未改**，纯结构变化；全量文本导出前后 0 变化；429 地图 error 0。
+- `events/map201_ev003_{before,after}.md` 与 `changes/harem_m201_structure.diff` 记录结构差异；只写 `Data/Map201.rvdata2`。
