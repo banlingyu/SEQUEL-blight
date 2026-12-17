@@ -1,0 +1,3018 @@
+{
+  "checks_run": [
+    "map tree, map properties and encounters",
+    "event command structure and references (plus every common event and troop page, which belong to the project rather than to a map)",
+    "graphic and audio file references"
+  ],
+  "maps_examined": 429,
+  "counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 5000
+  },
+  "findings": [
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 2 event 2 (EV002) page 0 command 21",
+      "location": {
+        "kind": "map_event",
+        "map_id": 2,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 21
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Skill1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 2 event 2 (EV002) page 0 command 24",
+      "location": {
+        "kind": "map_event",
+        "map_id": 2,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 24
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 2 event 2 (EV002) page 0 command 34",
+      "location": {
+        "kind": "map_event",
+        "map_id": 2,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 34
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 2 event 2 (EV002) page 0 command 45",
+      "location": {
+        "kind": "map_event",
+        "map_id": 2,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 45
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 2 event 2 (EV002) page 0 command 165",
+      "location": {
+        "kind": "map_event",
+        "map_id": 2,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 165
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 2 event 2 (EV002) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 2,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 7 (EV007) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 7 (EV007) page 0 command 10",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 10
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 9 (ラビィ　イベント) page 2 command 86",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 9,
+        "event_name": "ラビィ　イベント",
+        "page": 2,
+        "index": 86
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 11 (EV011) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 11,
+        "event_name": "EV011",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 12 (EV012) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 12,
+        "event_name": "EV012",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Skill1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 14 (EV014) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 14,
+        "event_name": "EV014",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 14 (EV014) page 0 command 10",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 14,
+        "event_name": "EV014",
+        "page": 0,
+        "index": 10
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 16 (EV016) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 16,
+        "event_name": "EV016",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 18 (EV018) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 18,
+        "event_name": "EV018",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 19 (EV019) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 19,
+        "event_name": "EV019",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 20 (EV020) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 20,
+        "event_name": "EV020",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 21 (EV021) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 21,
+        "event_name": "EV021",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 22 (EV022) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 22,
+        "event_name": "EV022",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 23 (EV023) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 23,
+        "event_name": "EV023",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 25 (EV025) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 25,
+        "event_name": "EV025",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 25 (EV025) page 0 command 10",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 25,
+        "event_name": "EV025",
+        "page": 0,
+        "index": 10
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 52 (EV052) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 52,
+        "event_name": "EV052",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 53 (EV053) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 53,
+        "event_name": "EV053",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 54 (EV054) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 54,
+        "event_name": "EV054",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 55 (EV055) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 55,
+        "event_name": "EV055",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 61 (EV061) page 1 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 61,
+        "event_name": "EV061",
+        "page": 1,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 61 (EV061) page 1 command 2",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 61,
+        "event_name": "EV061",
+        "page": 1,
+        "index": 2
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 3 event 65 (EV065) page 1 command 45",
+      "location": {
+        "kind": "map_event",
+        "map_id": 3,
+        "event_id": 65,
+        "event_name": "EV065",
+        "page": 1,
+        "index": 45
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 4 event 1 (EV001) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 4,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 4 event 6 (ティレマ) page 2 command 48",
+      "location": {
+        "kind": "map_event",
+        "map_id": 4,
+        "event_id": 6,
+        "event_name": "ティレマ",
+        "page": 2,
+        "index": 48
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 4 event 6 (ティレマ) page 5 command 49",
+      "location": {
+        "kind": "map_event",
+        "map_id": 4,
+        "event_id": 6,
+        "event_name": "ティレマ",
+        "page": 5,
+        "index": 49
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 4 event 6 (ティレマ) page 7 command 64",
+      "location": {
+        "kind": "map_event",
+        "map_id": 4,
+        "event_id": 6,
+        "event_name": "ティレマ",
+        "page": 7,
+        "index": 64
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 4 event 6 (ティレマ) page 9 command 58",
+      "location": {
+        "kind": "map_event",
+        "map_id": 4,
+        "event_id": 6,
+        "event_name": "ティレマ",
+        "page": 9,
+        "index": 58
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 4 event 6 (ティレマ) page 11 command 34",
+      "location": {
+        "kind": "map_event",
+        "map_id": 4,
+        "event_id": 6,
+        "event_name": "ティレマ",
+        "page": 11,
+        "index": 34
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 4 event 6 (ティレマ) page 13 command 74",
+      "location": {
+        "kind": "map_event",
+        "map_id": 4,
+        "event_id": 6,
+        "event_name": "ティレマ",
+        "page": 13,
+        "index": 74
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 4 event 6 (ティレマ) page 15 command 42",
+      "location": {
+        "kind": "map_event",
+        "map_id": 4,
+        "event_id": 6,
+        "event_name": "ティレマ",
+        "page": 15,
+        "index": 42
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 1 (EV001) page 0 command 7",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 7
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 2 (EV002) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Paralyze3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 4 (EV004) page 0 command 13",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 4,
+        "event_name": "EV004",
+        "page": 0,
+        "index": 13
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 5 (EV005) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 5,
+        "event_name": "EV005",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Cursor1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 7 (EV007) page 0 command 11",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 11
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Cursor1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 7 (EV007) page 0 command 13",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 13
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Cursor1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 7 (EV007) page 0 command 15",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 15
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Cursor1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 7 (EV007) page 0 command 17",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 17
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Cursor1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 7 (EV007) page 0 command 19",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 19
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Cursor1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 7 (EV007) page 0 command 21",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 21
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Decision2\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 7 (EV007) page 0 command 23",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 23
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Close2\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 7 (EV007) page 0 command 25",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 25
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 8 (EV008) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 8,
+        "event_name": "EV008",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Close2\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 9 (EV009) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 9,
+        "event_name": "EV009",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth4\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 5 event 9 (EV009) page 0 command 3",
+      "location": {
+        "kind": "map_event",
+        "map_id": 5,
+        "event_id": 9,
+        "event_name": "EV009",
+        "page": 0,
+        "index": 3
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 1 (EV001) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 0 command 283",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 0,
+        "index": 283
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 2 command 74",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 2,
+        "index": 74
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 2 command 306",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 2,
+        "index": 306
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 4 command 196",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 4,
+        "index": 196
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 6 command 107",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 6,
+        "index": 107
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 8 command 141",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 8,
+        "index": 141
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 10 command 159",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 10,
+        "index": 159
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 12 command 179",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 12,
+        "index": 179
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 14 command 74",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 14,
+        "index": 74
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 14 command 145",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 14,
+        "index": 145
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 16 command 48",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 16,
+        "index": 48
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 16 command 258",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 16,
+        "index": 258
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 16 command 262",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 16,
+        "index": 262
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 3 (ラビィ　イベント) page 16 command 265",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 3,
+        "event_name": "ラビィ　イベント",
+        "page": 16,
+        "index": 265
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Barrier\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 7 (EV007) page 0 command 7",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 7
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Barrier\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 7 (EV007) page 0 command 12",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 12
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Barrier\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 7 (EV007) page 0 command 17",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 17
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 12 (EV012) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 12,
+        "event_name": "EV012",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 13 (EV013) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 13,
+        "event_name": "EV013",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 28 (EV028) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 28,
+        "event_name": "EV028",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 6 event 29 (EV029) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 6,
+        "event_id": 29,
+        "event_name": "EV029",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 4 (EV004) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 4,
+        "event_name": "EV004",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Shop\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 33",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 33
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Skill3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 38",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 38
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 45",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 45
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Shop\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 73",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 73
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Skill3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 78",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 78
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 85",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 85
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Shop\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 113",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 113
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Skill3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 118",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 118
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 125",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 125
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Shop\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 153",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 153
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Skill3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 158",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 158
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 7 event 6 (EV006) page 0 command 165",
+      "location": {
+        "kind": "map_event",
+        "map_id": 7,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 165
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 8 event 1 (EV001) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 8,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 8 event 2 (EV002) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 8,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 8 event 5 (偽ラビィ) page 1 command 73",
+      "location": {
+        "kind": "map_event",
+        "map_id": 8,
+        "event_id": 5,
+        "event_name": "偽ラビィ",
+        "page": 1,
+        "index": 73
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 8 event 5 (偽ラビィ) page 4 command 131",
+      "location": {
+        "kind": "map_event",
+        "map_id": 8,
+        "event_id": 5,
+        "event_name": "偽ラビィ",
+        "page": 4,
+        "index": 131
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 8 event 5 (偽ラビィ) page 6 command 52",
+      "location": {
+        "kind": "map_event",
+        "map_id": 8,
+        "event_id": 5,
+        "event_name": "偽ラビィ",
+        "page": 6,
+        "index": 52
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 8 event 5 (偽ラビィ) page 8 command 59",
+      "location": {
+        "kind": "map_event",
+        "map_id": 8,
+        "event_id": 5,
+        "event_name": "偽ラビィ",
+        "page": 8,
+        "index": 59
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 8 event 5 (偽ラビィ) page 10 command 130",
+      "location": {
+        "kind": "map_event",
+        "map_id": 8,
+        "event_id": 5,
+        "event_name": "偽ラビィ",
+        "page": 10,
+        "index": 130
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 8 event 5 (偽ラビィ) page 12 command 68",
+      "location": {
+        "kind": "map_event",
+        "map_id": 8,
+        "event_id": 5,
+        "event_name": "偽ラビィ",
+        "page": 12,
+        "index": 68
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 8 event 5 (偽ラビィ) page 14 command 51",
+      "location": {
+        "kind": "map_event",
+        "map_id": 8,
+        "event_id": 5,
+        "event_name": "偽ラビィ",
+        "page": 14,
+        "index": 51
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 1 (EV001) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 4 (ウーラ) page 0 command 70",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 4,
+        "event_name": "ウーラ",
+        "page": 0,
+        "index": 70
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 4 (ウーラ) page 3 command 52",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 4,
+        "event_name": "ウーラ",
+        "page": 3,
+        "index": 52
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 4 (ウーラ) page 7 command 135",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 4,
+        "event_name": "ウーラ",
+        "page": 7,
+        "index": 135
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 4 (ウーラ) page 9 command 82",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 4,
+        "event_name": "ウーラ",
+        "page": 9,
+        "index": 82
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 4 (ウーラ) page 11 command 91",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 4,
+        "event_name": "ウーラ",
+        "page": 11,
+        "index": 91
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 4 (ウーラ) page 13 command 40",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 4,
+        "event_name": "ウーラ",
+        "page": 13,
+        "index": 40
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 6 (EV006) page 0 command 10",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 6,
+        "event_name": "EV006",
+        "page": 0,
+        "index": 10
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 11 (EV011) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 11,
+        "event_name": "EV011",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 15 (EV015) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 15,
+        "event_name": "EV015",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 16 (EV016) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 16,
+        "event_name": "EV016",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 17 (EV017) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 17,
+        "event_name": "EV017",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 18 (EV018) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 18,
+        "event_name": "EV018",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 19 (EV019) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 19,
+        "event_name": "EV019",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 9 event 59 (EV059) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 9,
+        "event_id": 59,
+        "event_name": "EV059",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 1 (EV001) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Saint9\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 3 (EV003) page 0 command 19",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 3,
+        "event_name": "EV003",
+        "page": 0,
+        "index": 19
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 4 (EV004) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 4,
+        "event_name": "EV004",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 9 (EV009) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 9,
+        "event_name": "EV009",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 10 (EV010) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 10,
+        "event_name": "EV010",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 13 ( ) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 13,
+        "event_name": " ",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 16 (EV016) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 16,
+        "event_name": "EV016",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 19 (EV019) page 2 command 58",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 19,
+        "event_name": "EV019",
+        "page": 2,
+        "index": 58
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 22 (EV022) page 2 command 58",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 22,
+        "event_name": "EV022",
+        "page": 2,
+        "index": 58
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 23 (EV023) page 2 command 58",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 23,
+        "event_name": "EV023",
+        "page": 2,
+        "index": 58
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Absorb1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 36 (EV036) page 0 command 9",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 36,
+        "event_name": "EV036",
+        "page": 0,
+        "index": 9
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Attack2\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 10 event 36 (EV036) page 0 command 14",
+      "location": {
+        "kind": "map_event",
+        "map_id": 10,
+        "event_id": 36,
+        "event_name": "EV036",
+        "page": 0,
+        "index": 14
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 11 event 1 (EV001) page 0 command 5",
+      "location": {
+        "kind": "map_event",
+        "map_id": 11,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 5
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 11 event 2 (EV002) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 11,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth4\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 11 event 3 (EV003) page 2 command 6",
+      "location": {
+        "kind": "map_event",
+        "map_id": 11,
+        "event_id": 3,
+        "event_name": "EV003",
+        "page": 2,
+        "index": 6
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 11 event 3 (EV003) page 3 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 11,
+        "event_id": 3,
+        "event_name": "EV003",
+        "page": 3,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 12 event 1 (EV001) page 0 command 5",
+      "location": {
+        "kind": "map_event",
+        "map_id": 12,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 5
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 12 event 4 (EV004) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 12,
+        "event_id": 4,
+        "event_name": "EV004",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 12 event 5 () page 0 command 84",
+      "location": {
+        "kind": "map_event",
+        "map_id": 12,
+        "event_id": 5,
+        "event_name": "",
+        "page": 0,
+        "index": 84
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 12 event 8 (EV008) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 12,
+        "event_id": 8,
+        "event_name": "EV008",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 12 event 9 (EV009) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 12,
+        "event_id": 9,
+        "event_name": "EV009",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 12 event 10 ( ) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 12,
+        "event_id": 10,
+        "event_name": " ",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth4\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 13 event 1 (EV001) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 13,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Dive\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 13 event 1 (EV001) page 0 command 6",
+      "location": {
+        "kind": "map_event",
+        "map_id": 13,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 6
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth4\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 13 event 1 (EV001) page 0 command 12",
+      "location": {
+        "kind": "map_event",
+        "map_id": 13,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 12
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 13 event 2 () page 0 command 91",
+      "location": {
+        "kind": "map_event",
+        "map_id": 13,
+        "event_id": 2,
+        "event_name": "",
+        "page": 0,
+        "index": 91
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 13 event 3 (EV003) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 13,
+        "event_id": 3,
+        "event_name": "EV003",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 13 event 4 (EV004) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 13,
+        "event_id": 4,
+        "event_name": "EV004",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 13 event 5 (EV005) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 13,
+        "event_id": 5,
+        "event_name": "EV005",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 13 event 9 (EV009) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 13,
+        "event_id": 9,
+        "event_name": "EV009",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 14 event 1 (EV001) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 14,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 14 event 2 (EV002) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 14,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 14 event 3 (EV003) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 14,
+        "event_id": 3,
+        "event_name": "EV003",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 14 event 4 (EV004) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 14,
+        "event_id": 4,
+        "event_name": "EV004",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 14 event 5 (EV005) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 14,
+        "event_id": 5,
+        "event_name": "EV005",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 14 event 9 (EV009) page 0 command 5",
+      "location": {
+        "kind": "map_event",
+        "map_id": 14,
+        "event_id": 9,
+        "event_name": "EV009",
+        "page": 0,
+        "index": 5
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Monster2\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 14 event 15 (EV015) page 0 command 4",
+      "location": {
+        "kind": "map_event",
+        "map_id": 14,
+        "event_id": 15,
+        "event_name": "EV015",
+        "page": 0,
+        "index": 4
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 14 event 15 (EV015) page 0 command 24",
+      "location": {
+        "kind": "map_event",
+        "map_id": 14,
+        "event_id": 15,
+        "event_name": "EV015",
+        "page": 0,
+        "index": 24
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Chest\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 14 event 17 (EV017) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 14,
+        "event_id": 17,
+        "event_name": "EV017",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 15 event 1 (EV001) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 15,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 15 event 2 (EV002) page 0 command 16",
+      "location": {
+        "kind": "map_event",
+        "map_id": 15,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 16
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Key\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 15 event 2 (EV002) page 1 command 5",
+      "location": {
+        "kind": "map_event",
+        "map_id": 15,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 1,
+        "index": 5
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 15 event 2 (EV002) page 1 command 7",
+      "location": {
+        "kind": "map_event",
+        "map_id": 15,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 1,
+        "index": 7
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 15 event 4 () page 0 command 46",
+      "location": {
+        "kind": "map_event",
+        "map_id": 15,
+        "event_id": 4,
+        "event_name": "",
+        "page": 0,
+        "index": 46
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 15 event 5 (EV005) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 15,
+        "event_id": 5,
+        "event_name": "EV005",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 15 event 5 (EV005) page 0 command 11",
+      "location": {
+        "kind": "map_event",
+        "map_id": 15,
+        "event_id": 5,
+        "event_name": "EV005",
+        "page": 0,
+        "index": 11
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 15 event 7 (EV007) page 0 command 71",
+      "location": {
+        "kind": "map_event",
+        "map_id": 15,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 71
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 15 event 8 (EV008) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 15,
+        "event_id": 8,
+        "event_name": "EV008",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 15 event 9 (EV009) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 15,
+        "event_id": 9,
+        "event_name": "EV009",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 1 (EV001) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 2 (EV002) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 4 (ニクス) page 0 command 166",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 4,
+        "event_name": "ニクス",
+        "page": 0,
+        "index": 166
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 4 (ニクス) page 0 command 202",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 4,
+        "event_name": "ニクス",
+        "page": 0,
+        "index": 202
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Chest\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 11 (EV011) page 0 command 3",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 11,
+        "event_name": "EV011",
+        "page": 0,
+        "index": 3
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 12 (EV012) page 0 command 5",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 12,
+        "event_name": "EV012",
+        "page": 0,
+        "index": 5
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 13 (EV013) page 0 command 8",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 13,
+        "event_name": "EV013",
+        "page": 0,
+        "index": 8
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 13 (EV013) page 0 command 11",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 13,
+        "event_name": "EV013",
+        "page": 0,
+        "index": 11
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 13 (EV013) page 0 command 14",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 13,
+        "event_name": "EV013",
+        "page": 0,
+        "index": 14
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 13 (EV013) page 0 command 15",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 13,
+        "event_name": "EV013",
+        "page": 0,
+        "index": 15
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 24 (EV024) page 0 command 4",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 24,
+        "event_name": "EV024",
+        "page": 0,
+        "index": 4
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 24 (EV024) page 0 command 7",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 24,
+        "event_name": "EV024",
+        "page": 0,
+        "index": 7
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth5\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 24 (EV024) page 0 command 10",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 24,
+        "event_name": "EV024",
+        "page": 0,
+        "index": 10
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 24 (EV024) page 0 command 11",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 24,
+        "event_name": "EV024",
+        "page": 0,
+        "index": 11
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Monster3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 25 (EV025) page 0 command 6",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 25,
+        "event_name": "EV025",
+        "page": 0,
+        "index": 6
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Ice1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 17 event 30 (偽ラビィ) page 0 command 56",
+      "location": {
+        "kind": "map_event",
+        "map_id": 17,
+        "event_id": 30,
+        "event_name": "偽ラビィ",
+        "page": 0,
+        "index": 56
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 18 event 1 (EV001) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 18,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Open3\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 18 event 2 (EV002) page 0 command 5",
+      "location": {
+        "kind": "map_event",
+        "map_id": 18,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 5
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 18 event 7 (EV007) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 18,
+        "event_id": 7,
+        "event_name": "EV007",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 18 event 8 (EV008) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 18,
+        "event_id": 8,
+        "event_name": "EV008",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 18 event 9 (EV009) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 18,
+        "event_id": 9,
+        "event_name": "EV009",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 18 event 10 (EV010) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 18,
+        "event_id": 10,
+        "event_name": "EV010",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 18 event 11 (EV011) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 18,
+        "event_id": 11,
+        "event_name": "EV011",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 19 event 9 (EV009) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 19,
+        "event_id": 9,
+        "event_name": "EV009",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 19 event 10 (EV010) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 19,
+        "event_id": 10,
+        "event_name": "EV010",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 19 event 15 (EV015) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 19,
+        "event_id": 15,
+        "event_name": "EV015",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 19 event 16 (EV016) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 19,
+        "event_id": 16,
+        "event_name": "EV016",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 19 event 17 (EV017) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 19,
+        "event_id": 17,
+        "event_name": "EV017",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Monster2\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 19 event 18 (EV018) page 0 command 15",
+      "location": {
+        "kind": "map_event",
+        "map_id": 19,
+        "event_id": 18,
+        "event_name": "EV018",
+        "page": 0,
+        "index": 15
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Absorb1\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 19 event 18 (EV018) page 0 command 22",
+      "location": {
+        "kind": "map_event",
+        "map_id": 19,
+        "event_id": 18,
+        "event_name": "EV018",
+        "page": 0,
+        "index": 22
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Attack2\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 19 event 18 (EV018) page 0 command 27",
+      "location": {
+        "kind": "map_event",
+        "map_id": 19,
+        "event_id": 18,
+        "event_name": "EV018",
+        "page": 0,
+        "index": 27
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Close2\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 19 event 18 (EV018) page 0 command 43",
+      "location": {
+        "kind": "map_event",
+        "map_id": 19,
+        "event_id": 18,
+        "event_name": "EV018",
+        "page": 0,
+        "index": 43
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 19 event 18 (EV018) page 1 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 19,
+        "event_id": 18,
+        "event_name": "EV018",
+        "page": 1,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 20 event 2 (EV002) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 20,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"River\" is not in Audio/BGS; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 20 event 4 (EV004) page 0 command 70",
+      "location": {
+        "kind": "map_event",
+        "map_id": 20,
+        "event_id": 4,
+        "event_name": "EV004",
+        "page": 0,
+        "index": 70
+      },
+      "checked": "48 files in Audio/BGS and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 20 event 5 (EV005) page 0 command 0",
+      "location": {
+        "kind": "map_event",
+        "map_id": 20,
+        "event_id": 5,
+        "event_name": "EV005",
+        "page": 0,
+        "index": 0
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 21 event 1 (EV001) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 21,
+        "event_id": 1,
+        "event_name": "EV001",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Move\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 21 event 2 (EV002) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 21,
+        "event_id": 2,
+        "event_name": "EV002",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Earth4\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 21 event 3 (EV003) page 0 command 1",
+      "location": {
+        "kind": "map_event",
+        "map_id": 21,
+        "event_id": 3,
+        "event_name": "EV003",
+        "page": 0,
+        "index": 1
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    },
+    {
+      "severity": "info",
+      "rule": "missing_audio",
+      "message": "\"Dive\" is not in Audio/SE; it may come from RPGVXAce, which could not be located. Pass --rtp with that folder to check properly.",
+      "where": "map 21 event 3 (EV003) page 0 command 6",
+      "location": {
+        "kind": "map_event",
+        "map_id": 21,
+        "event_id": 3,
+        "event_name": "EV003",
+        "page": 0,
+        "index": 6
+      },
+      "checked": "19 files in Audio/SE and any located RTP"
+    }
+  ],
+  "findings_truncated": true,
+  "rules_note": "Rules only cover event command parameters whose layout is confirmed for both VX Ace and VX; commands outside that set are not checked.",
+  "stopped_early": "collection stopped at 5000 findings, so this is not the whole picture. That many findings means something is wrong with the project as a whole -- start with the errors listed here."
+}

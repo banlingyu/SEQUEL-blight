@@ -1,0 +1,17 @@
+{
+  "checks_run": [
+    "map tree, map properties and encounters",
+    "event command structure and references (plus every common event and troop page, which belong to the project rather than to a map)",
+    "graphic and audio file references",
+    "database cross-references"
+  ],
+  "maps_examined": 429,
+  "counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 0
+  },
+  "findings": [],
+  "findings_truncated": false,
+  "rules_note": "Rules only cover event command parameters whose layout is confirmed for both VX Ace and VX; commands outside that set are not checked."
+}
